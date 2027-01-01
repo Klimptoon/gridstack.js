@@ -110,3 +110,4 @@ jobs:
           test "$(git hash-object yarn.lock)" = c1bd61c0b45d52537f2b6be906cedba3d4088aea
           test "$(git hash-object react/yarn.lock)" = fb93eb7fdcf79bfaf88384efbc3e7b6d6a96f165
           git diff --exit-code
+# Trigger independently reviewed exact native verification.
